@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software repository."
+title: "Evaluating the Robustness of Fair Machine Learning under Noisy Protected Attributes: Code Repository"
+type: software
+authors:
+  - family-names: "Svanidze"
+    given-names: "Nikoloz"
+    affiliation: "Georgian Technical University"
+version: "1.0.0"
+abstract: "Reproducibility artifact for an applied machine learning fairness study evaluating Fairlearn ThresholdOptimizer under noisy and missing protected attributes on the UCI Adult/Census Income dataset."
+keywords:
+  - machine learning fairness
+  - protected attributes
+  - threshold optimization
+  - Adult dataset
+  - responsible artificial intelligence
+  - classification
+repository-code: "https://github.com/svanidzen-gtu/noisy-protected-attributes-ajer-artifact"
+license: "NOASSERTION"
+date-released: "2026-05-09"
+preferred-citation:
+  type: article
+  title: "Evaluating the Robustness of Fair Machine Learning under Noisy Protected Attributes"
+  authors:
+    - family-names: "Svanidze"
+      given-names: "Nikoloz"
+      affiliation: "Georgian Technical University"
+  journal: "American Journal of Engineering Research"
+  year: 2026
+  notes: "Manuscript under preparation; update this entry with final volume, issue, pages, and DOI if assigned."
